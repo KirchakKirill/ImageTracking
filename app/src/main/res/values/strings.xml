@@ -1,3 +1,10 @@
 <resources>
     <string name="app_name">Image Tracking</string>
+    <string name="choose_image">Выбрать изображение</string>
+    <string name="loading">Загрузка…</string>
+    <string name="image_read_error">Не удалось прочитать изображение. Выберите другой файл.</string>
+    <string name="selected_image">Выбранное изображение</string>
+    <string name="model_enlarged">Модель увеличена. Поворачивайте и масштабируйте её жестами.</string>
+    <string name="searching_for_marker">Ищу метку</string>
+    <string name="marker_in_focus">Метка в фокусе</string>
 </resources>

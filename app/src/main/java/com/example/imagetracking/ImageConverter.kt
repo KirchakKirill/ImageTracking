@@ -9,13 +9,13 @@ class ImageConverter {
 
     fun convertImageToBitmap(context: Context, image: String): Bitmap {
         return context.assets.open(image).use { `is` ->
-            BitmapFactory.decodeStream(`is`)
+            requireNotNull(BitmapFactory.decodeStream(`is`)) { "Failed to decode image asset." }
         }
     }
 
     fun convertImageUriToBitmap(context: Context, uri: Uri): Bitmap {
         return context.contentResolver.openInputStream(uri).use { `is` ->
-            BitmapFactory.decodeStream(`is`)
+            requireNotNull(BitmapFactory.decodeStream(`is`))  {"Failed to decode image from uri"}
         }
     }
 }

@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Image Tracking</string>
+    <string name="choose_image">Choose image</string>
+    <string name="loading">Loading…</string>
+    <string name="image_read_error">Could not read the image. Please choose another file.</string>
+    <string name="selected_image">Selected image</string>
+    <string name="model_enlarged">The model was enlarged. Rotate and scale it with gestures.</string>
+    <string name="searching_for_marker">Looking for marker</string>
+    <string name="marker_in_focus">Marker in focus</string>
+</resources>

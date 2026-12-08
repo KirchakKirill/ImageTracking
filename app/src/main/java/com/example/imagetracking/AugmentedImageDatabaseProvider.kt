@@ -5,11 +5,9 @@ import com.google.ar.core.Session
 
 class AugmentedImageDatabaseProvider {
 
-    private var database: AugmentedImageDatabase? = null
-
-    fun Instance(session: Session): AugmentedImageDatabase {
-        return database ?: AugmentedImageDatabase(session).apply {
-            database = this
+    fun createForSession(session: Session, image: ImageModel): AugmentedImageDatabase {
+        return AugmentedImageDatabase(session).apply {
+            ImageDao(this).insertImage(image)
         }
     }
 }
